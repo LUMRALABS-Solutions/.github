@@ -16,4 +16,4 @@
 - LinkedIn: https://www.linkedin.com/company/lumra-labs/
 - X: https://x.com/lumralabs
 
-Free 45-minute consultation: info@lumralabs.com
+45-minute consultation, no commitment: info@lumralabs.com
